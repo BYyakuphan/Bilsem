@@ -1,0 +1,5 @@
+cd C:\Users\Yakup\Desktop\businness\python\Bilsem
+.\mediapipe_env\Scripts\activate
+bilsem.py
+pyside6-uic my_form.ui -o my_form.py
+python my_form_app.py
